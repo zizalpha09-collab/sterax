@@ -326,7 +326,7 @@ class SteraxBotClient(commands.Bot):
                 label=button_label or "Verify",
                 url=verify_url,
                 style=discord.ButtonStyle.link,
-                emoji="🛡️",
+                emoji=discord.PartialEmoji(name="arraw", id=1545764510407589888, animated=True),
             )
             view.add_item(btn)
 
@@ -794,7 +794,7 @@ class BotManager:
                 label=button_label if button_label and button_label.strip() else "Verify",
                 url=verify_url,
                 style=discord.ButtonStyle.link,
-                emoji="🛡️",
+                emoji=discord.PartialEmoji(name="arraw", id=1545764510407589888, animated=True),
             )
             view.add_item(btn)
 
